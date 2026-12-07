@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sabor Criollo Restaurant: comida peruana, pedidos en línea y reservas de mesa.">
+  <title>Reserva de mesa | Sabor Criollo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="logo" href="index.html" aria-label="Sabor Criollo, inicio">
+      <span class="logo-icono"><i class="fa-solid fa-utensils" aria-hidden="true"></i></span>
+      <span>Sabor Criollo<small>Restaurant</small></span>
+    </a>
+    <button class="hamburguesa" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPrincipal">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menuPrincipal" class="menu" aria-label="Navegación principal">
+      <ul id="listaMenu">
+        <li class="menu-centro"><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="reserva.html" class="activo" aria-current="page">Reservas</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><button class="enlace" id="btnBuscar" aria-label="Buscar platos"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button></li>
+        <li><a href="carrito.html" aria-label="Carrito de pedidos"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span class="insignia" id="contadorCarrito">0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="contenedor">
+  <div class="reserva-marco">
+    <div class="reserva-foto" role="img" aria-label="Mesa número 5 de nuestro restaurante">
+      <div>
+        <h2>Reserva tu mesa</h2>
+        <p>Disfruta de una experiencia única en nuestro restaurante.</p>
+      </div>
+    </div>
+
+    <form class="reserva-form" id="formReserva" data-validar novalidate>
+      <h2>Formulario de reserva</h2>
+      <div class="campo"><label for="nombre">Nombre completo</label>
+        <input id="nombre" type="text" placeholder="Ingresa tu nombre" data-regla="requerido|solotexto|min:3|max:100" autocomplete="name"></div>
+      <div class="campo"><label for="fecha">Fecha</label>
+        <input id="fecha" type="date" data-regla="requerido"></div>
+      <div class="campo"><label for="hora">Hora</label>
+        <select id="hora" data-regla="requerido"><option value="">Selecciona una hora</option><option value="12:00">12:00</option><option value="12:30">12:30</option><option value="13:00">13:00</option><option value="13:30">13:30</option><option value="14:00">14:00</option><option value="14:30">14:30</option><option value="15:00">15:00</option><option value="15:30">15:30</option><option value="16:00">16:00</option><option value="16:30">16:30</option><option value="17:00">17:00</option><option value="17:30">17:30</option><option value="18:00">18:00</option><option value="18:30">18:30</option><option value="19:00">19:00</option><option value="19:30">19:30</option><option value="20:00">20:00</option><option value="20:30">20:30</option><option value="21:00">21:00</option><option value="21:30">21:30</option></select></div>
+      <div class="campo"><label for="personas">Número de personas</label>
+        <select id="personas" data-regla="requerido"><option value="">Selecciona el número de personas</option><option value="1">1 persona</option><option value="2">2 personas</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 personas</option><option value="6">6 personas</option><option value="7">7 personas</option><option value="8">8 personas</option><option value="9">9 personas</option><option value="10">10 personas</option><option value="11">11 personas</option><option value="12">12 personas</option></select></div>
+      <div class="campo"><label for="mesa">Mesa disponible</label>
+        <select id="mesa" data-regla="requerido"><option value="">Selecciona una mesa</option></select>
+        <div class="estado-mesa" id="estadoMesa" aria-live="polite">Elige fecha y hora para ver las mesas libres.</div></div>
+      <button class="boton boton-bloque" type="submit"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Confirmar reserva</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-grid">
+    <section>
+      <h3><i class="fa-solid fa-utensils" aria-hidden="true"></i> Sabor Criollo</h3>
+      <p>Auténtica gastronomía peruana con ingredientes de calidad y atención cordial.</p>
+    </section>
+    <section>
+      <h3>Horario</h3>
+      <p>Lunes a domingo<br>12:00 p. m. – 10:00 p. m.</p>
+    </section>
+    <section>
+      <h3>Contacto</h3>
+      <p><a href="contacto.html">Escríbenos</a><br><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ica, Perú<br>
+         <i class="fa-solid fa-phone" aria-hidden="true"></i> (056) 000-000<br>
+         <i class="fa-solid fa-envelope" aria-hidden="true"></i> hola@saborcriollo.pe</p>
+    </section>
+  </div>
+  <p class="derechos">&copy; 2026 Sabor Criollo Restaurant · Proyecto académico – Taller de Programación Web (UTP)<br>
+    Versión estática de demostración: los datos se guardan solo en tu navegador.</p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo" hidden>
+  <div class="modal-caja">
+    <button class="modal-cerrar" id="modalCerrar" aria-label="Cerrar ventana">&times;</button>
+    <div id="modalContenido"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/datos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/validaciones.js"></script>
+<script src="js/formularios.js"></script>
+</body>
+</html>

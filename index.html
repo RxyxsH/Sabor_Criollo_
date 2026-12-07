@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sabor Criollo Restaurant: comida peruana, pedidos en línea y reservas de mesa.">
+  <title>Inicio | Sabor Criollo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="logo" href="index.html" aria-label="Sabor Criollo, inicio">
+      <span class="logo-icono"><i class="fa-solid fa-utensils" aria-hidden="true"></i></span>
+      <span>Sabor Criollo<small>Restaurant</small></span>
+    </a>
+    <button class="hamburguesa" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPrincipal">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menuPrincipal" class="menu" aria-label="Navegación principal">
+      <ul id="listaMenu">
+        <li class="menu-centro"><a href="index.html" class="activo" aria-current="page">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="reserva.html">Reservas</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><button class="enlace" id="btnBuscar" aria-label="Buscar platos"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button></li>
+        <li><a href="carrito.html" aria-label="Carrito de pedidos"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span class="insignia" id="contadorCarrito">0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="hero" aria-label="Presentación">
+  <div class="contenedor">
+    <h1>Sabor Criollo en cada plato</h1>
+    <p>Disfruta de la mejor gastronomía peruana en un ambiente acogedor y familiar.</p>
+    <div class="acciones">
+      <a class="boton" href="menu.html">Ver menú</a>
+      <a class="boton boton-claro" href="reserva.html">Reservar mesa</a>
+    </div>
+  </div>
+</section>
+
+<section class="destacados" aria-labelledby="tDestacados">
+  <div class="contenedor aparecer">
+    <h2 id="tDestacados">Platos destacados</h2>
+    <div class="rejilla-4" id="listaDestacados"></div>
+  </div>
+</section>
+
+<section class="intro" aria-labelledby="tIntro">
+  <div class="contenedor intro-grid aparecer">
+    <div>
+      <h2 id="tIntro">Bienvenido a Sabor Criollo</h2>
+      <p>Somos un restaurante de comida peruana que une tradición, ingredientes frescos y una atención cordial. Aquí puedes revisar la carta, pedir en línea y reservar tu mesa en pocos pasos.</p>
+    </div>
+    <div class="intro-botones">
+      <a class="boton boton-borde" href="nosotros.html">Conócenos</a>
+      <a class="boton boton-borde" href="galeria.html">Ver galería</a>
+      <a class="boton boton-borde" href="contacto.html">Contáctanos</a>
+    </div>
+  </div>
+</section>
+
+<section class="banda" aria-label="Nuestras ventajas">
+  <div class="contenedor banda-grid">
+    <div><i class="fa-solid fa-utensils" aria-hidden="true"></i><p>Platos tradicionales<br>peruanos</p></div>
+    <div><i class="fa-regular fa-heart" aria-hidden="true"></i><p>Ingredientes de<br>primera calidad</p></div>
+    <div><i class="fa-solid fa-user-group" aria-hidden="true"></i><p>Ambiente cálido<br>y familiar</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-grid">
+    <section>
+      <h3><i class="fa-solid fa-utensils" aria-hidden="true"></i> Sabor Criollo</h3>
+      <p>Auténtica gastronomía peruana con ingredientes de calidad y atención cordial.</p>
+    </section>
+    <section>
+      <h3>Horario</h3>
+      <p>Lunes a domingo<br>12:00 p. m. – 10:00 p. m.</p>
+    </section>
+    <section>
+      <h3>Contacto</h3>
+      <p><a href="contacto.html">Escríbenos</a><br><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ica, Perú<br>
+         <i class="fa-solid fa-phone" aria-hidden="true"></i> (056) 000-000<br>
+         <i class="fa-solid fa-envelope" aria-hidden="true"></i> hola@saborcriollo.pe</p>
+    </section>
+  </div>
+  <p class="derechos">&copy; 2026 Sabor Criollo Restaurant · Proyecto académico – Taller de Programación Web (UTP)<br>
+    Versión estática de demostración: los datos se guardan solo en tu navegador.</p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo" hidden>
+  <div class="modal-caja">
+    <button class="modal-cerrar" id="modalCerrar" aria-label="Cerrar ventana">&times;</button>
+    <div id="modalContenido"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/datos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/tienda.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sabor Criollo Restaurant: comida peruana, pedidos en línea y reservas de mesa.">
+  <title>Mi carrito | Sabor Criollo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="logo" href="index.html" aria-label="Sabor Criollo, inicio">
+      <span class="logo-icono"><i class="fa-solid fa-utensils" aria-hidden="true"></i></span>
+      <span>Sabor Criollo<small>Restaurant</small></span>
+    </a>
+    <button class="hamburguesa" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPrincipal">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menuPrincipal" class="menu" aria-label="Navegación principal">
+      <ul id="listaMenu">
+        <li class="menu-centro"><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="reserva.html">Reservas</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><button class="enlace" id="btnBuscar" aria-label="Buscar platos"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button></li>
+        <li><a href="carrito.html" class="activo" aria-current="page" aria-label="Carrito de pedidos"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span class="insignia" id="contadorCarrito">0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="contenedor seccion">
+  <h1 class="titulo-carrito"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Mi carrito</h1>
+
+  <div id="carritoVacio" class="vacio" hidden>
+    <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+    <p>Tu carrito está vacío.</p>
+    <a class="boton" href="menu.html">Ir al menú</a>
+  </div>
+
+  <div id="carritoContenido" hidden>
+    <div class="tabla-wrap">
+      <table>
+        <caption class="sr-only">Productos del carrito</caption>
+        <thead><tr><th>Producto</th><th>Precio unitario</th><th>Cantidad</th><th>Subtotal</th><th><span class="sr-only">Quitar</span></th></tr></thead>
+        <tbody id="filasCarrito"></tbody>
+      </table>
+    </div>
+    <div class="resumen">
+      <div><span>Subtotal</span><span id="subtotal">S/ 0.00</span></div>
+      <div><span>IGV (18%)</span><span id="igv">S/ 0.00</span></div>
+      <div class="total"><span>Total</span><span id="total">S/ 0.00</span></div>
+    </div>
+    <div class="acciones-carrito">
+      <a class="boton boton-borde" href="menu.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Seguir comprando</a>
+      <button class="boton" id="btnConfirmar"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Confirmar pedido</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-grid">
+    <section>
+      <h3><i class="fa-solid fa-utensils" aria-hidden="true"></i> Sabor Criollo</h3>
+      <p>Auténtica gastronomía peruana con ingredientes de calidad y atención cordial.</p>
+    </section>
+    <section>
+      <h3>Horario</h3>
+      <p>Lunes a domingo<br>12:00 p. m. – 10:00 p. m.</p>
+    </section>
+    <section>
+      <h3>Contacto</h3>
+      <p><a href="contacto.html">Escríbenos</a><br><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ica, Perú<br>
+         <i class="fa-solid fa-phone" aria-hidden="true"></i> (056) 000-000<br>
+         <i class="fa-solid fa-envelope" aria-hidden="true"></i> hola@saborcriollo.pe</p>
+    </section>
+  </div>
+  <p class="derechos">&copy; 2026 Sabor Criollo Restaurant · Proyecto académico – Taller de Programación Web (UTP)<br>
+    Versión estática de demostración: los datos se guardan solo en tu navegador.</p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo" hidden>
+  <div class="modal-caja">
+    <button class="modal-cerrar" id="modalCerrar" aria-label="Cerrar ventana">&times;</button>
+    <div id="modalContenido"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/datos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/tienda.js"></script>
+<script src="js/formularios.js"></script>
+</body>
+</html>

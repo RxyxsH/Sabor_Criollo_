@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sabor Criollo Restaurant: comida peruana, pedidos en línea y reservas de mesa.">
+  <title>Panel de administración | Sabor Criollo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div class="admin">
+  <aside class="admin-lateral">
+    <a class="logo" href="index.html">
+      <span class="logo-icono"><i class="fa-solid fa-utensils" aria-hidden="true"></i></span>
+      <span>Sabor Criollo<small>Restaurant</small></span>
+    </a>
+    <nav aria-label="Menú del panel" style="display:contents">
+      <a href="#dashboard"><i class="fa-solid fa-house" aria-hidden="true"></i> Dashboard</a>
+      <a href="#productos"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Productos</a>
+      <a href="#categorias"><i class="fa-solid fa-folder" aria-hidden="true"></i> Categorías</a>
+      <a href="#pedidos"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Pedidos</a>
+      <a href="#reservas"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Reservas</a>
+      <a href="#clientes"><i class="fa-solid fa-users" aria-hidden="true"></i> Clientes</a>
+      <a href="#consultas"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Consultas</a>
+    </nav>
+    <a href="#" id="btnRestablecer"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Restablecer demo</a>
+    <a class="salir" href="#" id="btnSalirAdmin"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Cerrar sesión</a>
+  </aside>
+  <div class="admin-principal">
+    <header class="admin-barra"><i class="fa-solid fa-circle-user" aria-hidden="true"></i> Administrador</header>
+    <main class="admin-contenido">
+      <h1 id="adminTitulo">Panel de administración</h1>
+      <p class="sub" id="adminSub">Resumen general del restaurante</p>
+      <div id="adminContenido"></div>
+    </main>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/datos.js"></script>
+<script src="js/admin-base.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
